@@ -1,0 +1,6 @@
+fastapi
+python-dotenv
+uvicorn[standard]
+imagekitio
+fastapi-users[sqlalchemy]
+aiosqlite
